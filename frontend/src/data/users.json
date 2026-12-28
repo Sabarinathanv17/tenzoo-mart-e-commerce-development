@@ -1,0 +1,89 @@
+[
+  {
+    "id": "admin1",
+    "name": "Admin User",
+    "email": "admin@tenzoo.com",
+    "password": "admin123",
+    "role": "admin",
+    "phone": "+91 98401 23456",
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "address": {
+      "street": "12, 2nd Main Road, Anna Nagar West",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "zipCode": "600040",
+      "country": "India"
+    }
+  },
+  {
+    "id": "user1",
+    "name": "Kishore L",
+    "email": "john@example.com",
+    "password": "user123",
+    "role": "customer",
+    "phone": "+91 98765 43210",
+    "createdAt": "2024-01-15T00:00:00.000Z",
+    "address": {
+      "street": "45, DB Road, RS Puram",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "zipCode": "641002",
+      "country": "India"
+    }
+  },
+  {
+    "id": "db_rajesh",
+    "name": "Rajesh Kumar",
+    "email": "rajesh.delivery@tenzoo.com",
+    "password": "delivery123",
+    "role": "delivery_boy",
+    "phone": "+91 98401 23456",
+    "bike": "Honda Activa 6G",
+    "bikeNumber": "TN-01-AB-1234",
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "db_suresh",
+    "name": "Suresh Raina",
+    "email": "suresh@tenzoo.com",
+    "password": "delivery123",
+    "role": "delivery_boy",
+    "phone": "+91 98402 34567",
+    "bike": "Hero Splendor Plus",
+    "bikeNumber": "TN-09-CD-5678",
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "db_karthik",
+    "name": "Karthik V",
+    "email": "karthik@tenzoo.com",
+    "password": "delivery123",
+    "role": "delivery_boy",
+    "phone": "+91 98403 45678",
+    "bike": "TVS Jupiter EV",
+    "bikeNumber": "TN-14-EV-9012",
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "db_vetri",
+    "name": "Vetri Maran",
+    "email": "vetri@tenzoo.com",
+    "password": "delivery123",
+    "role": "delivery_boy",
+    "phone": "+91 98404 56789",
+    "bike": "Yamaha FZ",
+    "bikeNumber": "TN-07-VT-4321",
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "db_mani",
+    "name": "Manikandan S",
+    "email": "mani@tenzoo.com",
+    "password": "delivery123",
+    "role": "delivery_boy",
+    "phone": "+91 98405 67890",
+    "bike": "Bajaj Pulsar 150",
+    "bikeNumber": "TN-10-MN-8765",
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  }
+]

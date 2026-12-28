@@ -1,0 +1,42 @@
+[
+  {
+    "id": "emp2",
+    "employeeId": "EMP002",
+    "name": "Mike Wilson",
+    "email": "mike@tenzoo.com",
+    "password": "emp123",
+    "phone": "+1-555-0202",
+    "department": "shipping",
+    "position": "Shipping Coordinator",
+    "status": "active",
+    "hireDate": "2023-03-20",
+    "createdAt": "2023-03-20T00:00:00.000Z",
+    "permissions": {
+      "canAddProducts": true,
+      "canEditProducts": true,
+      "canDeleteProducts": false,
+      "canManageOrders": true,
+      "canShipOrders": true
+    }
+  },
+  {
+    "id": "emp3",
+    "employeeId": "EMP003",
+    "name": "Emily Brown",
+    "email": "emily@tenzoo.com",
+    "password": "emp123",
+    "phone": "+1-555-0203",
+    "department": "warehouse",
+    "position": "Warehouse Associate",
+    "status": "active",
+    "hireDate": "2023-06-10",
+    "createdAt": "2023-06-10T00:00:00.000Z",
+    "permissions": {
+      "canAddProducts": true,
+      "canEditProducts": false,
+      "canDeleteProducts": false,
+      "canManageOrders": false,
+      "canShipOrders": true
+    }
+  }
+]

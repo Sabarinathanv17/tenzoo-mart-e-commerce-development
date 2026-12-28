@@ -1,0 +1,5 @@
+import seaborn as sns
+import matplotlib.pyplot as plt
+
+print("Seaborn version:", sns.__version__)
+print("Matplotlib imported successfully!")

@@ -1,0 +1,13 @@
+[
+  { "id": "all", "name": "All", "emoji": "📦" },
+  { "id": "phones", "name": "Phones", "emoji": "📱" },  
+  { "id": "Vehicle accessories", "name": "Vehicle Accessories", "emoji": "🚗" },
+  { "id": "Electronics", "name": "Electronics", "emoji": "🏍️" },
+  { "id": "fashion", "name": "Fashion", "emoji": "👔" },
+  { "id": "kids section", "name": "Toys", "emoji": "🧸" },
+  { "id": "gym-equipment", "name": "Gym Equipment", "emoji": "🏋️" },
+  { "id": "sports", "name": "Sports", "emoji": "⚽" },
+  { "id": "protein-supplement", "name": "protein-supplement", "emoji": "🍿" },
+  { "id": "Furniture", "name": "Furniture", "emoji": "🏠" },
+  { "id": "Appliances", "name": "Appliances", "emoji": "🏠" }
+]
